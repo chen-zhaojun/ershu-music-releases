@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "notes": "v1.1.0 更新内容：\n- 全新车机原生风格全屏播放页（大封面、超大按钮）\n- 断点续播、播放失败自动换源\n- 播放历史 / 搜索历史 / 榜单发现页\n- 均衡器与驾驶音效、4 套主题换肤\n- Windows：托盘常驻、桌面歌词、收藏/歌单本地持久化（不再因端口变化丢失）\n- 下载管理、本地曲库播放、版本更新检查\n- 车机版：MediaSession 方向盘/蓝牙控制、导航播报自动避让、U 盘导入歌曲",
-  "download_url": "https://github.com/chen-zhaojun/ershu-music-releases/releases/tag/v1.1.0",
-  "download_url_win": "https://github.com/chen-zhaojun/ershu-music-releases/releases/download/v1.1.0/ershu-music-setup-v1.1.0.exe",
-  "download_url_android": "https://github.com/chen-zhaojun/ershu-music-releases/releases/download/v1.1.0/ershu-music-car-v1.1.0.apk"
+  "version": "1.1.1",
+  "notes": "v1.1.1 更新：应用图标由红酒杯更换为金色音符，功能与 v1.1 完全一致。\n\nv1.1.0 更新内容：\n- 全新车机原生风格全屏播放页（大封面、超大按钮）\n- 断点续播、播放失败自动换源\n- 播放历史 / 搜索历史 / 榜单发现页\n- 均衡器与驾驶音效、4 套主题换肤\n- Windows：托盘常驻、桌面歌词、收藏/歌单本地持久化（不再因端口变化丢失）\n- 下载管理、本地曲库播放、版本更新检查\n- 车机版：MediaSession 方向盘/蓝牙控制、导航播报自动避让、U 盘导入歌曲",
+  "download_url": "https://github.com/chen-zhaojun/ershu-music-releases/releases/tag/v1.1.1",
+  "download_url_win": "https://github.com/chen-zhaojun/ershu-music-releases/releases/download/v1.1.1/ershu-music-setup-v1.1.1.exe",
+  "download_url_android": "https://github.com/chen-zhaojun/ershu-music-releases/releases/download/v1.1.1/ershu-music-car-v1.1.1.apk"
 }
