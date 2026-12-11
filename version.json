@@ -1,7 +1,7 @@
 {
-  "version": "1.1.3",
-  "notes": "v1.1.3 修复：单实例限制——软件只能同时打开一个。重复双击快捷方式/重复启动时，不会开出第二个窗口，而是自动切换回已打开的窗口并提示。车机版重复点图标同样回到已有界面。\n\nv1.1.2：音源搜索多通道自动降级（网易云→QQ→酷狗）、联网请求走本地代理。\n\nv1.1.1：应用图标更换为金色音符。\n\nv1.1.0：车机原生播放页、断点续播、自动换源、历史/榜单、均衡器、多主题、托盘常驻、桌面歌词、云同步、下载管理、版本更新检查。",
-  "download_url": "https://github.com/chen-zhaojun/ershu-music-releases/releases/tag/v1.1.3",
-  "download_url_win": "https://github.com/chen-zhaojun/ershu-music-releases/releases/download/v1.1.3/ershu-music-setup-v1.1.3.exe",
-  "download_url_android": "https://github.com/chen-zhaojun/ershu-music-releases/releases/download/v1.1.3/ershu-music-car-v1.1.3.apk"
+  "version": "1.1.4",
+  "notes": "v1.1.4 修复：搜索一直“正在搜索中”不返回结果的问题。根因是本地代理转发音源接口响应时未正确标记响应边界（上游为分块传输），浏览器无法判定数据结束而永久等待。已修复代理响应处理，并为页面联网请求增加 25 秒超时兜底。\n\nv1.1.3：单实例限制（重复打开自动切回已有窗口）。\nv1.1.2：搜索多通道自动降级；联网请求走本地代理。\nv1.1.1：图标更换为金色音符。\nv1.1.0：车机原生播放页、断点续播、自动换源、历史/榜单、均衡器、多主题、托盘常驻、桌面歌词、云同步、下载管理、版本更新检查。",
+  "download_url": "https://github.com/chen-zhaojun/ershu-music-releases/releases/tag/v1.1.4",
+  "download_url_win": "https://github.com/chen-zhaojun/ershu-music-releases/releases/download/v1.1.4/ershu-music-setup-v1.1.4.exe",
+  "download_url_android": "https://github.com/chen-zhaojun/ershu-music-releases/releases/download/v1.1.4/ershu-music-car-v1.1.4.apk"
 }
